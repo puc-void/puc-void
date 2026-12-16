@@ -6,11 +6,12 @@
 
 <h1>Hi 👋, I'm MD RABIUL HOSSEN</h1>
 
-<h3>Full-Stack Developer • Mobile App Developer • AI Enthusiast</h3>
+<h3>Full-Stack Developer • Mobile App Developer • AI Enthusiast • Networking & Cyber Security Learner</h3>
 
 <p>
 I build modern web applications, mobile apps, APIs and intelligent systems
 with a focus on clean architecture, useful products and continuous learning.
+I'm also exploring networking fundamentals and cyber security to build safer systems.
 </p>
 
 <p>
@@ -26,7 +27,7 @@ with a focus on clean architecture, useful products and continuous learning.
 <img src="https://komarev.com/ghpvc/?username=puc-void&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS"/>
 </p>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=850&lines=Full+Stack+Developer;Next.js+%7C+React+%7C+Node.js;MongoDB+%7C+MySQL+%7C+Firebase;Kotlin+%7C+Java+%7C+Python;Building+Useful+Things+With+Code+%F0%9F%9A%80" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=850&lines=Full+Stack+Developer;Next.js+%7C+React+%7C+Node.js;MongoDB+%7C+MySQL+%7C+Firebase;Kotlin+%7C+Java+%7C+Python;Networking+%7C+Cyber+Security+Learner;Building+Useful+Things+With+Code+%F0%9F%9A%80" />
 
 </div>
 
@@ -51,6 +52,8 @@ currently_learning:
   - TypeScript
   - System Design
   - AI Integration
+  - Networking Fundamentals
+  - Cyber Security
 
 philosophy:
   - Build
@@ -66,7 +69,7 @@ philosophy:
 <table align="center">
 <tr>
 
-<td width="33%" align="center">
+<td width="25%" align="center">
 
 ### 🌐 Web Development
 
@@ -74,7 +77,7 @@ Building responsive and scalable web applications using modern frontend and back
 
 </td>
 
-<td width="33%" align="center">
+<td width="25%" align="center">
 
 ### 📱 Mobile Development
 
@@ -82,11 +85,19 @@ Creating Android applications with Kotlin, Java, Firebase and REST APIs.
 
 </td>
 
-<td width="33%" align="center">
+<td width="25%" align="center">
 
 ### 🤖 AI & Automation
 
 Exploring AI-powered applications, intelligent systems and automation with Python.
+
+</td>
+
+<td width="25%" align="center">
+
+### 🔐 Networking & Cyber Security
+
+Learning networking fundamentals, network protocols, and security best practices to build safer systems.
 
 </td>
 
@@ -114,6 +125,14 @@ Exploring AI-powered applications, intelligent systems and automation with Pytho
 ### 🧰 Tools & DevOps
 
 <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,figma,vercel,netlify,postman,npm,bash" />
+
+### 🔐 Networking & Security (Learning)
+
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
+<img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=nmap&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"/>
+<img src="https://img.shields.io/badge/TCP%2FIP-4B8BBE?style=for-the-badge&logo=internetcomputer&logoColor=white"/>
 
 </div>
 
@@ -243,14 +262,16 @@ uploading, sessions and administrative features.
 
 <div align="center">
 
-| Area           | Focus                                |
-| -------------- | ------------------------------------ |
-| 🌐 Web         | React, Next.js, Node.js              |
-| 📱 Mobile      | Kotlin, Android, Firebase            |
-| 🗄️ Database   | MongoDB, MySQL, Firebase             |
-| 🤖 AI          | Python, AI APIs, Intelligent Systems |
-| ☁️ Deployment  | Vercel, Netlify                      |
-| 🧰 Development | Git, GitHub, Linux, VS Code          |
+| Area              | Focus                                                        |
+| ----------------- | ------------------------------------------------------------ |
+| 🌐 Web            | React, Next.js, Node.js                                      |
+| 📱 Mobile         | Kotlin, Android, Firebase                                    |
+| 🗄️ Database      | MongoDB, MySQL, Firebase                                     |
+| 🤖 AI             | Python, AI APIs, Intelligent Systems                         |
+| 🔐 Networking     | TCP/IP, Routing & Switching, Network Fundamentals            |
+| 🛡️ Cyber Security | Security Basics, Network Security, Ethical Hacking Basics    |
+| ☁️ Deployment     | Vercel, Netlify                                              |
+| 🧰 Development    | Git, GitHub, Linux, VS Code                                  |
 
 </div>
 
@@ -264,6 +285,8 @@ uploading, sessions and administrative features.
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
 <img src="https://img.shields.io/badge/System%20Design-FF6B35?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/AI%20Integration-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Networking-0078D4?style=for-the-badge&logo=cisco&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cyber%20Security-B22222?style=for-the-badge&logo=hackthebox&logoColor=white"/>
 
 </div>
 
@@ -308,12 +331,14 @@ uploading, sessions and administrative features.
 <div align="center">
 
 ```text
-💻 Code      → Building practical software
-🌐 Web       → Full-stack applications
-📱 Mobile    → Android development
-🤖 AI        → Intelligent applications
-🐧 Linux     → Daily development environment
-🚀 Goal      → Build useful technology
+💻 Code        → Building practical software
+🌐 Web         → Full-stack applications
+📱 Mobile      → Android development
+🤖 AI          → Intelligent applications
+🔐 Networking  → Understanding how networks work
+🛡️ Security    → Learning to build safer systems
+🐧 Linux       → Daily development environment
+🚀 Goal        → Build useful technology
 ```
 
 </div>
